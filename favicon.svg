@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F8A5B" />
+      <stop offset="100%" stop-color="#0C4A32" />
+    </linearGradient>
+    <clipPath id="bodyClip">
+      <rect x="64" y="64" width="896" height="896" rx="201" ry="201" />
+    </clipPath>
+    <mask id="ticketMask">
+      <rect x="0" y="0" width="1024" height="1024" fill="#000" />
+      <rect x="128" y="278" width="768" height="468" rx="44" ry="44" fill="#fff" />
+      <circle cx="640" cy="278" r="50" fill="#000" />
+      <circle cx="640" cy="746" r="50" fill="#000" />
+    </mask>
+    <pattern id="checker" x="662" y="278" width="160" height="160" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="80" height="80" fill="#17181C" />
+      <rect x="80" y="80" width="80" height="80" fill="#17181C" />
+    </pattern>
+  </defs>
+  <g clip-path="url(#bodyClip)">
+    <rect x="64" y="64" width="896" height="896" fill="url(#bg)" />
+    <g transform="rotate(-10 512 512)">
+      <g mask="url(#ticketMask)">
+        <rect x="128" y="278" width="768" height="468" fill="#FBF7EC" />
+        <rect x="662" y="278" width="234" height="468" fill="url(#checker)" />
+        <line x1="640" y1="336" x2="640" y2="688" stroke="#17181C" stroke-opacity="0.5" stroke-width="10" stroke-dasharray="22 18" />
+        <line x1="384" y1="278" x2="384" y2="746" stroke="#1C7F54" stroke-width="32" />
+        <circle cx="384" cy="512" r="136" fill="none" stroke="#1C7F54" stroke-width="44" />
+        <circle cx="384" cy="512" r="56" fill="#E8262A" />
+      </g>
+    </g>
+    <rect x="67" y="67" width="890" height="890" rx="198" ry="198" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="6" />
+  </g>
+</svg>
